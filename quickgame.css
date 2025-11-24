@@ -1,0 +1,29 @@
+/*
+declaration block:
+
+selector{
+    property : value;
+    property2 : value;
+}
+*/
+
+body{
+    background-color: grey;
+    color: whitesmoke;
+    text-align: center;
+    margin-right: 200px; 
+    background-image: url(images/mariopic.jpg);
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+}
+
+
+h1{
+    text-align: center;
+    color: whitesmoke;
+}
+
+footer{
+     text-align: center;
+     color: whitesmoke;
+}
